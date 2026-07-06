@@ -1,5 +1,6 @@
 # Reflective Journal: ML Workflow & Learning Types
 **Student Name**: Denis Aosa  
+**Student ID**: 217409436  
 **Course**: ITAI 1371 - Introduction to Machine Learning  
 **Assignment**: Module 3 Lab  
 

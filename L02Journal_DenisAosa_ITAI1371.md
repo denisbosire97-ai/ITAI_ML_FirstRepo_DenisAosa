@@ -1,5 +1,8 @@
 # Reflective Journal — Module 2: ML Development Tools
-## Denis Aosa | ITAI 1371 — Intro to Machine Learning
+**Student Name**: Denis Aosa  
+**Student ID**: 217409436  
+**Course**: ITAI 1371 - Introduction to Machine Learning  
+**Assignment**: Module 2 Lab  
 
 ---
 

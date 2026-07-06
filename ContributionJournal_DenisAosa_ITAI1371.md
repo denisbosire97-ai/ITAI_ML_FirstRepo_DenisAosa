@@ -1,7 +1,7 @@
 # Contribution Journal — ITAI 1371 Group ML_1371_12321 4
 
 ## Group Members
-- Denis Aosa
+- Denis Aosa (Student ID: 217409436)
 - Aven Gilbert
 - Victoria Simmons
 - Mary Balemba
